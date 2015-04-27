@@ -1,6 +1,6 @@
-Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://github.com/knowthelist/fhem-tablet-ui/) bestimmt. Eine Demo-Installation befindet sich unter http://fhem.nesg.es/demo/. 
+Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://github.com/knowthelist/fhem-tablet-ui/) bestimmt. 
 
-Widgets:
+## Widgets ##
 
 * [klimatrend](../klimatrend)
 * [kodinowplaying](../kodinowplaying)
@@ -10,3 +10,16 @@ Widgets:
 * [wind_direction](../wind_direction)
 * [settimer](../settimer)
 * [iframe](../iframe)
+
+## Installation ##
+
+* [Installation](https://github.com/nesges/Widgets-for-fhem-tablet-ui/wiki/Installation)
+
+## Weiteres ##
+
+* [Widgets FTUI im Fhem-Forum](http://forum.fhem.de/index.php/topic,36122.0.html)
+* [FTUI Repository auf Github](https://github.com/knowthelist/fhem-tablet-ui)
+* [FTUI im Fhem-Forum](http://forum.fhem.de/index.php/topic,34233.0.html)
+* [FHEM Tablet UI FAQ](http://www.fhemwiki.de/wiki/FHEM_Tablet_UI/FAQ)
+* [Demo-Installation](http://fhem.nesg.es/demo/)
+* [Quellen der Demo-Installation auf Github](https://github.com/nesges/TabletUI-Demo-WOPR)
