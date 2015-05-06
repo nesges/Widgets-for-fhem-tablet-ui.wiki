@@ -17,6 +17,7 @@ Ein Button mit den vier Status "on", "off", "unknown" und "uninteresting". Abhä
 * unknown -> uninteresting
 * uninteresting -> on
 
+data-set kann auch explizit definiert werden:
 
     <div data-type="multistatebutton" 
            data-device="TEST"
