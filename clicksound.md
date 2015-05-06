@@ -8,14 +8,14 @@ Das Widget bringt die Library [ion.sound](http://ionden.com/a/plugins/ion.sound/
 
     <div data-type="clicksound"
         data-sound="ion-button-tiny"
-        data-volume="200"
+        data-length="200"
         data-bind-to="[data-type=button]"></div>
 
 Widgets vom Typ "button" werden den Sound "ion-button-tiny" 200ms lang abspielen, wenn sie geklickt werden.
 
     <div data-type="clicksound"
         data-sound='["ion-button-tiny","ion-bell-ring","ion-tap"]'
-        data-volume='[200,300,400]'
+        data-length='[200,300,400]'
         data-bind-to='["+button","+knob","+slider"]'></div>
 
 Widgets der Typen "button", "switch" und "push" werden den Sound "ion-button-tiny" 200ms lang abspielen; Widgets vom Typ "volume" und "thermostat" werden den Sound "ion-bell-ring" 300ms lang abspielen; Widgets vom Typ "slider" und "dimmer" werden den Sound "ion-tap" 400ms lang abspielen.
