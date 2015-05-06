@@ -1,3 +1,5 @@
+Achtung: Das Widget wird noch nicht ausgeliefert, kann aber aus dem testing-Verzeichnis bezogen werden.
+
 Variante des push-Widgets das den set-Befehl abhängig vom gelesenen Status ändert.
 
 ### HTML
