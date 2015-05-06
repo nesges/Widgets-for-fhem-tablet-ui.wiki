@@ -11,6 +11,7 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 * [settimer](settimer)
 * [iframe](iframe)
 * [clicksound](clicksound)
+* [multistatebutton](multistatebutton)
 
 ## Installation ##
 
