@@ -30,7 +30,7 @@ Optional kann das Attribut sound als Array angegeben werden. Es wird automatisch
 
 #### length
 
-Abspiellänge in Milisekunden. Default: 200
+Abspiellänge in Milisekunden. Kann als Array angegeben werden und wird in dem Fall mit den Arrays sound und bind-play-to verknüft. Default: 200
 
 #### bind-play-to
 
@@ -49,6 +49,8 @@ an. Zur Vereinfachung der Konfiguration sind folgende Spezialselektoren definier
 * +widgets: alle Widgets
 * +everything: alles!
 
+Kann als Array angegeben werden und wird in dem Fall mit den Arrays sound und length verknüft.
+
 #### bind-to
 
 Kurzform von data-bind-play-to
@@ -57,3 +59,6 @@ Kurzform von data-bind-play-to
 
 Wie bind-play-to, startet aber kein Abspielen, sondern pausiert es. Evtl. Interessant bei Sounddateien mit längerer Spieldauer
 
+#### volume
+
+Wert zwischen 0 und 100 der die prozentuale Wiedergabelautstärke angibt. Manche Browser können auch mit Werten über 100 umgehen. Die Wiedergabelautstärke wird dann entsprechend erhöht. Default: 100
