@@ -17,12 +17,14 @@ Ein Button mit den vier Status "on", "off", "unknown" und "uninteresting". Abhä
 * unknown -> uninteresting
 * uninteresting -> on
 
+
     <div data-type="multistatebutton" 
            data-device="TEST"
            data-get-on='["on","off","unknown","uninteresting"]'
            data-set='["A","B","C","D"]'
            data-set-default='X'
            ></div>
+
 
 * on -> A
 * off -> B
