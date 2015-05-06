@@ -2,14 +2,14 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 
 ## Widgets ##
 
-* [klimatrend](../klimatrend)
-* [kodinowplaying](../kodinowplaying)
-* [button](../button)
-* [clock](../clock)
-* [weather](../weather)
-* [wind_direction](../wind_direction)
-* [settimer](../settimer)
-* [iframe](../iframe)
+* [klimatrend](klimatrend)
+* [kodinowplaying](kodinowplaying)
+* [button](button)
+* [clock](clock)
+* [weather](weather)
+* [wind_direction](wind_direction)
+* [settimer](settimer)
+* [iframe](iframe)
 * [clicksound](clicksound)
 
 ## Installation ##
