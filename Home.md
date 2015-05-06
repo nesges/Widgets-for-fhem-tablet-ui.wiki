@@ -10,6 +10,7 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 * [wind_direction](../wind_direction)
 * [settimer](../settimer)
 * [iframe](../iframe)
+* [clicksound](../clicksound)
 
 ## Installation ##
 
