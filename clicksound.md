@@ -1,5 +1,3 @@
-**Achtung: Das Widget ist noch in der Testphase und wird deshalb noch nicht per Fhem-Update ausgeliefert.**
-
 Mit dem Widget "clicksound" können Sounds an Click-Events von Elementen gebunden werden. D.h. beim klicken/berühren eines Elementes wird ein Sound abgespielt. Über Selektoren im Attribut data-bind-to werden die Elemente ausgewählt, es können verschiedenen Selektoren unterschiedliche Sounds zugewiesen werden. Das Widget selbst ist nicht sichtbar. 
 
 Das Widget bringt die Library [ion.sound](http://ionden.com/a/plugins/ion.sound/en.html) mit, die einige Sounds vordefiniert. 
