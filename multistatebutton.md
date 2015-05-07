@@ -1,5 +1,7 @@
 **Achtung: Das Widget wird noch nicht ausgeliefert, kann aber aus dem testing-Verzeichnis bezogen werden.**
 
+![multistatebutton screenshot](https://github.com/nesges/Widgets-for-fhem-tablet-ui/raw/screenshots/screenshots/multistatebutton.png?raw=true)
+
 Variante des push-Widgets das den set-Befehl abhängig vom gelesenen Status ändert.
 
 ### HTML
