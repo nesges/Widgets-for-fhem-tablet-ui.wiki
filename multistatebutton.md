@@ -1,10 +1,12 @@
 **Achtung: Das Widget wird noch nicht ausgeliefert, kann aber aus dem testing-Verzeichnis bezogen werden.**
 
-![multistatebutton screenshot](https://github.com/nesges/Widgets-for-fhem-tablet-ui/raw/screenshots/screenshots/multistatebutton.png?raw=true)
+![multistatebutton screenshot](https://github.com/nesges/Widgets-for-fhem-tablet-ui/raw/screenshots/screenshots/widget_multistatebutton.png?raw=true)
 
 Variante des push-Widgets das den set-Befehl abhängig vom gelesenen Status ändert.
 
 ### HTML
+
+#### Vier Status mit Vorder- und Hintergrundfarben
 
     <div data-type="multistatebutton" 
            data-device="TEST"
@@ -21,7 +23,7 @@ Ein Button mit den vier Status "on", "off", "unknown" und "uninteresting". Abhä
 * unknown -> uninteresting
 * uninteresting -> on
 
-data-set kann auch explizit definiert werden:
+#### Explizit definiertes set-Array
 
     <div data-type="multistatebutton" 
            data-device="TEST"
@@ -30,7 +32,6 @@ data-set kann auch explizit definiert werden:
            data-set-default='X'
            ></div>
 
-
 * on -> A
 * off -> B
 * unknown -> C
@@ -38,6 +39,19 @@ data-set kann auch explizit definiert werden:
 
 Ist das device in einem nicht durch get-on definierten Status wird 'X' gesendet. 
 
+#### KODI Repeat-Modus
+
+    <div data-type="multistatebutton"
+        data-device="KODI"
+        data-get="repeat"
+        data-get-on='["off","one","all"]'
+        data-set='["repeat one","repeat all","repeat off"]'
+        data-set-default="repeat off"
+        data-icons='["fa-long-arrow-right","nesges-repeat-one","nesges-repeat"]'
+        data-on-background-color='#339999'
+        class="cell"></div>
+
+Ein Wechselschalter für den Widerholungsmodus von Kodi, wie oben im Screenshot zu sehen. Da ein Reading ('repeat') verändert wird, muss der Name des Readings im set-Array mit angegeben werden. 
 ### Attribute
 
 Zusätzlich bzw. abweichend von Standard-Button-Attributen:
