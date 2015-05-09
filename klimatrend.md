@@ -60,7 +60,7 @@ Farbcode für ansteigenden Trend. Default ist rgb(180,80,80)
 Farbcode für fallenden Trend. Default ist rgb(80,80,180)
 
 #### highmark
-Wertunterschied ab der der Trend als "steil" gilt und entsprechend gekennzeichnet ist. Default ist "1" für Temperaturwerte und "5" für Humidity-Werte. 
+Wertunterschied ab der der Trend als "steil" gilt und entsprechend gekennzeichnet ist. Default ist "1" für Temperaturwerte ("temp" im Namen des Readings) und "5" für Humidity-Werte ("humidity" im Namen des Readings). 
 
 #### highmark-icon
 Font-Awesome-Icon das zur Darstellung oberhalb der highmark benutzt werden soll. Default ist: "fa-angle-double"
