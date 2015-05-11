@@ -12,6 +12,8 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 * [iframe](iframe)
 * [clicksound](clicksound)
 * [multistatebutton](multistatebutton)
+* [mpdnowplaying](mpdnowplaying)
+* [joinedlabel](joinedlabel)
 
 ## Installation ##
 
