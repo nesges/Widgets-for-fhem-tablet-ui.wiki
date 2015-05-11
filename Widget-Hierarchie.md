@@ -4,6 +4,10 @@
     * widget_famultibutton
         * [widget_button](button)
         * [widget_multistatebutton](multistatebutton)
+        * widget_pagetab
+        * widget_push
+        * widget_switch
+        * widget_symbol
     * [widget_iframe](iframe)
     * [widget_klimatrend](klimatrend)
     * widget_knob
@@ -11,3 +15,18 @@
             * [widget_settimer](settimer)
             * [widget_wind_direction](wind_direction)
     * [widget_kodinowplaying](kodinowplaying)
+    * widget_rotor
+    * widget_select
+    * widget_weather
+
+TODO:
+* widget_circlemenu
+* widget_dimmer
+* widget_homestatus
+* widget_image
+* widget_label
+* widget_level
+* widget_playstream
+* widget_simplechart
+* widget_slider
+* widget_thermostat
