@@ -1,0 +1,13 @@
+* widget_widget
+    * [widget_clicksound](clicksound)
+    * [widget_clock](clock)
+    * widget_famultibutton
+        * [widget_button](button)
+        * [widget_multistatebutton](multistatebutton)
+    * [widget_iframe](iframe)
+    * [widget_klimatrend](klimatrend)
+    * widget_knob
+        * widget_volume
+            * [widget_settimer](settimer)
+            * [widget_wind_direction](wind_direction)
+    * [widget_kodinowplaying](kodinowplaying)
