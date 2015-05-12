@@ -37,3 +37,7 @@ Zeichenfolge mit der die Readings verbunden werden. Default: " "
 Schablone zur Ausgabe der Readings. Kann stat glue verwendet werden. Die Schablone ist ein String, in dem alle Vorkommen von $1, $2, $3 etc. durch das korrespondierende Reading (Wert aus get) ersetzt werden. D.h. mask="$1 - $2 - $3" ist das gleiche wie glue=" - ", aber mask="$1 - $2 + $3" verbindet die letzten beiden Werte durch ein Plussymbol statt eines Bindestriches. 
 
 Daneben ist es mit mask auch möglich Prefixe und Suffixe anzugeben, die nur dann eingefügt werden, wenn das Reading nicht leer ist. Dazu wird eine erweiterte Syntax verwendet: mask="[$1: ][$2 - ][$3]". Hat das erste Reading einen Wert wird es um ": " ergänzt eingefügt. Hat das zweite Reading einen Wert wird es um " - " ergänzt eingefügt. Hat das dritte Reading einen Wert wird es ohne Ergänzung eingefügt. Hat eines der Readings keinen Wert, wird seine in eckige Klammern gefasste Umgebung nicht eingefügt.
+
+### CSS Klassen
+
+Alle einzelnen Werte können mittels einer CSS Klasse joinedlabel_get_# gestylt werden. Darin ist "#" durch die Stelle des Wertes im get-Array zu ersetzen (beginnend bei 1).
