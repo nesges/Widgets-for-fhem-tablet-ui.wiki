@@ -29,6 +29,3 @@ Reading mit dem Streamnamen. Default: name
 Reading mit der Tracknummer. Default: track
 #### title
 Reading mit dem Titel. Default: title
-#### class-(album|artist|name|track|title)
-
-CSS-Klasse für das entsprechende Feld. Die Klasse wird auf ein span-Element das das Feld umschliesst angewendet. Kein Default.
