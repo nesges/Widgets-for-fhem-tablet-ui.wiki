@@ -60,3 +60,9 @@ Wie bind-play-to, startet aber kein Abspielen, sondern pausiert es. Evtl. Intere
 #### volume
 
 Wert zwischen 0 und 100 der die prozentuale Wiedergabelautstärke angibt. Manche Browser können auch mit Werten über 100 umgehen. Die Wiedergabelautstärke wird dann entsprechend erhöht. Default: 100
+
+### Bekannte Probleme
+
+In der ursprünglichen Fassung der FTUI Installationsanleitung wurde der HTTPSRV URL nicht bis auf Fileebene angegeben. Da HTTPSRV sehr fehlertolerant arbeitet war das bisher nie ein Problem. Das clicksound-Widget findet in dieser Konfiguration allerdings die Soundfiles nicht. Der URL muss daher auf www/tablet/index.html angepasst werden, bzw. komplett:
+
+    define tablet_ui HTTPSRV tablet/index.html ./www/tablet Tablet Frontend
