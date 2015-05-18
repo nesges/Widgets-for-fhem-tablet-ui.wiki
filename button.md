@@ -28,6 +28,10 @@ URL die beim Klick auf den Button im Hintergrund per XMLHttpRequest aufgerufen w
 
 Fhem-Befehl der beim Klick auf den Button gesetzt werden soll. fhem-cmd und url können nicht gleichzeitig verwendet werden. url hat Vorrang, wenn beide notiert werden.
 
+#### cmd
+
+Alias für fhem-cmd
+
 #### (deprecated!) color
 
 Das Attribut wird nicht mehr empfohlen und in einem zukünftigen Release entfernt. Bitte statt dessen data-on-color, data-off-color, data-on-background-color, data-off-background-color verwenden.
