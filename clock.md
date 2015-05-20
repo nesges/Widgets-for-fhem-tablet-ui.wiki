@@ -40,9 +40,34 @@ Die Formatangabe nutzt die gleichen Kennzeichner wie php date(), unterstützt ab
     u: Millisekunden mit führender Null
     O: Zeitunterschied zur Greenwich time (GMT) in Stunden
     U: Sekunden seit Beginn der UNIX-Epoche (January 1 1970 00:00:00 GMT)
+    l: Wochentag
+    D: Wochentag gekürzt
+    S: Anhang der englischen Aufzählung für einen Monatstag, zwei Zeichen
+    F: Monat als ganzes Wort, wie January oder March
+    M: Monatsname gekürzt
+    g: Stunde im 12-Stunden-Format, ohne führende Nullen
+    h: Stunde im 12-Stunden-Format, mit führenden Nullen
+    a: am/pm
+    A: AM/PM
     
 Das Format wird als String angegeben, Kennzeichner werden ersetzt, die übrigen Zeichen bleiben stehen. Default "H:i:s"
 
 #### interval
 
 Das Aktualisierungsinterval in Milisekunden. Default 1000.
+
+#### days
+
+Array der Bezeichner für Wochentagsnamen. Werden zur Ersetzung für die Formate l und D verwendet. Statt eines Arrays kann das Keyword "english" verwendet werden um englische Wochentagsnamen zu verwenden. Default: ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"] 
+
+#### shortday-length
+
+Länge des abgekürzten Wochentagsbezeichners im Format D. Default: 3
+
+#### months
+
+Array der Bezeichner für Monatsnamen. Werden zur Ersetzung für die Formate F und M verwendet. Statt eines Arrays kann das Keyword "english" verwendet werden um englische Monatsnamen zu verwenden. Default: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"] 
+
+#### shortday-length
+
+Länge des abgekürzten Monatsbezeichner im Format M. Default: 3
