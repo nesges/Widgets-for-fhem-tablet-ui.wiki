@@ -68,6 +68,6 @@ Länge des abgekürzten Wochentagsbezeichners im Format D. Default: 3
 
 Array der Bezeichner für Monatsnamen. Werden zur Ersetzung für die Formate F und M verwendet. Statt eines Arrays kann das Keyword "english" verwendet werden um englische Monatsnamen zu verwenden. Default: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"] 
 
-#### shortday-length
+#### shortmonth-length
 
-Länge des abgekürzten Monatsbezeichner im Format M. Default: 3
+Länge des abgekürzten Monatsbezeichners im Format M. Default: 3
