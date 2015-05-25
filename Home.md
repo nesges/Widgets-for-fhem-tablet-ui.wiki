@@ -14,6 +14,9 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 * [multistatebutton](multistatebutton)
 * [mpdnowplaying](mpdnowplaying)
 * [joinedlabel](joinedlabel)
+* [itunes_artwork](itunes_artwork)
+* [reload](reload)
+* [javascript](javascript)
 
 ## Installation ##
 
