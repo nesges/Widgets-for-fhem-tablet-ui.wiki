@@ -38,6 +38,9 @@ Schablone zur Ausgabe der Readings. Kann stat glue verwendet werden. Die Schablo
 
 Daneben ist es mit mask auch möglich Prefixe und Suffixe anzugeben, die nur dann eingefügt werden, wenn das Reading nicht leer ist. Dazu wird eine erweiterte Syntax verwendet: mask="[$1: ][$2 - ][$3]". Hat das erste Reading einen Wert wird es um ": " ergänzt eingefügt. Hat das zweite Reading einen Wert wird es um " - " ergänzt eingefügt. Hat das dritte Reading einen Wert wird es ohne Ergänzung eingefügt. Hat eines der Readings keinen Wert, wird seine in eckige Klammern gefasste Umgebung nicht eingefügt.
 
+#### substitution
+Regex-Subsitution in der Notation "s/regex/subst/modifier", die auf den zusammengesetzten Wert - ggf. nach der Anwendung von "mask" - angewendet werden soll. "/" ist durch ein beliebiges Zeichen ersetzbar. 
+
 ### CSS Klassen
 
 Alle einzelnen Werte können mittels einer CSS Klasse joinedlabel_get_# gestylt werden. Darin ist "#" durch die Stelle des Wertes im get-Array zu ersetzen (beginnend bei 1).
