@@ -1,5 +1,3 @@
-**Aktuell noch im testing-Verzeichnis**
-
 Ermöglicht die Ausführung beliebigen Javascript-Codes aus einem Reading.
 
 ### HTML
