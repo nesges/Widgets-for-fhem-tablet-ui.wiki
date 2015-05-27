@@ -1,5 +1,3 @@
-**Aktuell noch im testing-Verzeichnis**
-
 ![itunes_artwork screenshot](https://github.com/nesges/Widgets-for-fhem-tablet-ui/raw/screenshots/screenshots/widget_itunes_artwork_background.png?raw=true) ![itunes_artwork screenshot](https://github.com/nesges/Widgets-for-fhem-tablet-ui/raw/screenshots/screenshots/widget_itunes_artwork.png?raw=true)
 
 itunes_artwork durchsucht die iTunes-Datenbank anhand eines Arrays von beliebigen Suchworten nach einem Cover-Artwork und zeigt dieses an. 
