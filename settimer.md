@@ -53,6 +53,12 @@ Wert der anstelle der eingestellten Uhrzeit als off-Kommando mit dem unteren But
 
 Breite des Widgets in Pixeln. Mit data-width="auto" werden die Knobs am linken und die Buttons am rechten Rand des umgebenden Elementes plaziert. Default: 380
 
+### CSS-Classes
+
+#### large
+
+Die Klasse "large" vergrößert das Widget um 150%
+
 ### Styling
 
 Um das Aussehen des Widgets ans eigene Layout anzupassen, haben die Elemente CSS-Klassen, die überschrieben werden können.
