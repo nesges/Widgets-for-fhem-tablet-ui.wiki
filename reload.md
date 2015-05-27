@@ -1,5 +1,3 @@
-**Aktuell noch im testing-Verzeichnis**
-
 ### HTML
 
     <div data-type="reload"
