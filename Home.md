@@ -1,7 +1,6 @@
 Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://github.com/knowthelist/fhem-tablet-ui/) bestimmt. 
 
 ## Widgets ##
-
 * [klimatrend](klimatrend)
 * [kodinowplaying](kodinowplaying)
 * [button](button)
@@ -23,7 +22,7 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 * [Installation](https://github.com/nesges/Widgets-for-fhem-tablet-ui/wiki/Installation)
 
 ## Weiteres ##
-
+* [Widget Hierarchie](Widget-Hierarchie)
 * [Widgets FTUI im Fhem-Forum](http://forum.fhem.de/index.php/topic,36122.0.html)
 * [FTUI Repository auf Github](https://github.com/knowthelist/fhem-tablet-ui)
 * [FTUI im Fhem-Forum](http://forum.fhem.de/index.php/topic,34233.0.html)
