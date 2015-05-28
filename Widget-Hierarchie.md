@@ -9,12 +9,18 @@
         * widget_switch
         * widget_symbol
     * [widget_iframe](iframe)
+    * widget_image
+        * [widget_itunes_artwork](itunes_artwork)
+    * [widget_javascript](javascript)
     * [widget_klimatrend](klimatrend)
     * widget_knob
         * widget_volume
             * [widget_settimer](settimer)
             * [widget_wind_direction](wind_direction)
+        * widget_thermostat
     * [widget_kodinowplaying](kodinowplaying)
+    * widget_label
+    * [widget_reload](reload)
     * widget_rotor
     * widget_select
     * widget_weather
@@ -23,10 +29,7 @@ TODO:
 * widget_circlemenu
 * widget_dimmer
 * widget_homestatus
-* widget_image
-* widget_label
 * widget_level
 * widget_playstream
 * widget_simplechart
 * widget_slider
-* widget_thermostat
