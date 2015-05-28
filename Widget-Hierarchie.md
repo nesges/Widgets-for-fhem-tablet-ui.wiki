@@ -20,6 +20,8 @@
         * widget_thermostat
     * [widget_kodinowplaying](kodinowplaying)
     * widget_label
+        * [widget_joinedlabel](joinedlabel)
+            * [widget_mpdnowplaying](mpdnowplaying)
     * [widget_reload](reload)
     * widget_rotor
     * widget_select
