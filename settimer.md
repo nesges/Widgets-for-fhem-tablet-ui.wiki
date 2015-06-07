@@ -53,6 +53,22 @@ Wert der anstelle der eingestellten Uhrzeit als off-Kommando mit dem unteren But
 
 Breite des Widgets in Pixeln. Mit data-width="auto" werden die Knobs am linken und die Buttons am rechten Rand des umgebenden Elementes plaziert. Default: 380
 
+#### running-get
+
+Reading das anzeigt, ob das Weckprogramm aktiv ist. Default: STATE
+
+#### running-get-on
+
+Wert, der anzeigt, ob das Weckprogramm aktiv ist. Default: running
+
+#### running-blink
+
+Soll der Off-Button bei aktivem Weckprogramm blinken? Default: true
+
+#### running-color
+
+Farbe des Off-Buttons bei aktivem Weckprogramm. Default: #0069aa
+
 ### CSS-Classes
 
 #### large
