@@ -45,9 +45,13 @@ Reading das beschickt werden soll. Die Uhrzeit wird in der Form HH:MM gesendet. 
 
 Befehl mit dem Ã„nderungen an Fhem gesendet werden. Default: set
 
-#### off
+#### set-off
 
 Wert der anstelle der eingestellten Uhrzeit als off-Kommando mit dem unteren Button gesendet werden soll. Default: off
+
+#### off
+
+Alias für set-off.
 
 #### width
 
@@ -60,6 +64,10 @@ Reading das anzeigt, ob das Weckprogramm aktiv ist. Default: STATE
 #### running-get-on
 
 Wert, der anzeigt, ob das Weckprogramm aktiv ist. Default: running
+
+#### running-set-off
+
+Wert der als off-Kommando mit dem unteren Button gesendet werden soll, wenn das Weckprogramm aktiv ist. Default ist der Wert des Attributes set-off.
 
 #### running-blink
 
