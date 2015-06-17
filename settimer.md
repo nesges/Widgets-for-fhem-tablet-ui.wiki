@@ -43,7 +43,7 @@ Reading das beschickt werden soll. Die Uhrzeit wird in der Form HH:MM gesendet. 
 
 #### cmd
 
-Befehl mit dem Ã„nderungen an Fhem gesendet werden. Default: set
+Befehl mit dem Änderungen an Fhem gesendet werden. Default: set
 
 #### set-off
 
@@ -52,6 +52,10 @@ Wert der anstelle der eingestellten Uhrzeit als off-Kommando mit dem unteren But
 #### off
 
 Alias für set-off.
+
+#### get-off
+
+Wert der als "off" interpretiert werden soll. Default: Wert von set-off
 
 #### width
 
