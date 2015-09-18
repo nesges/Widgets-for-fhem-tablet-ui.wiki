@@ -16,6 +16,7 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 * [itunes_artwork](itunes_artwork)
 * [reload](reload)
 * [javascript](javascript)
+* [svgplot](svgplot)
 
 ## Installation ##
 
