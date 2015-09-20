@@ -30,3 +30,4 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 * [FHEM Tablet UI FAQ](http://www.fhemwiki.de/wiki/FHEM_Tablet_UI/FAQ)
 * [Demo-Installation](http://fhem.nesg.es/demo/)
 * [Quellen der Demo-Installation auf Github](https://github.com/nesges/TabletUI-Demo-WOPR)
+* [Updatebenachrichtigung in Fhem konfigurieren](http://forum.fhem.de/index.php?topic=34233.msg287146#msg287146)
