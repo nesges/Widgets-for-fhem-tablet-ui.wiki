@@ -47,15 +47,15 @@ Timeout in Milisekunden nachdem die Suche abgebrochen werden soll. Default: 3000
 
 #### loadingimg
 
-URL des Ladebildes während des Suchvorganges. Default: iamges/loading.svg
+URL des Ladebildes während des Suchvorganges. Default: images/loading.svg
 
 #### stoppedimg
 
-URL des Stopbildes, wenn der Player im Status "stop" ist. Default: iamges/stop.svg
+URL des Stopbildes, wenn der Player im Status "stop" ist. Default: images/stop.svg
 
 #### notfoundimg
 
-URL des Bildes zur Anzeige, wenn die Suche kein Ergebnis hatte. Default: iamges/unknown.svg
+URL des Bildes zur Anzeige, wenn die Suche kein Ergebnis hatte. Default: images/unknown.svg
 
 #### stripbrackets
 
