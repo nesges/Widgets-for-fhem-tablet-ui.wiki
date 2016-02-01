@@ -17,6 +17,7 @@ Die Widgets dieser Sammlung sind zur Verwendung in [fhem-tablet-ui](https://gith
 * [reload](reload)
 * [javascript](javascript)
 * [svgplot](svgplot)
+* [countdown](countdown)
 
 ## Installation ##
 
