@@ -14,6 +14,14 @@ Zeigt die verbleibende Zeit bis zum Wert von TIMER1 als Countdown an. Der Countd
    
 ### Attribute
 
+device
+
+Name eines Devices mit der Zielzeit in der Form HH:MM:SS oder HH:MM. Kein Default.
+
+get
+
+Name eines Readings mit der Zielzeit in der Form HH:MM:SS oder HH:MM. Default: STATE
+
 #### readymessage
 
 Text, der nach erreichen der Zielzeit angezeigt werden soll. Default: '00:00:00'
